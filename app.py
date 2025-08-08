@@ -10,56 +10,56 @@ st.title("Deteksi Tingkat Kebahagiaan di Kota")
 # Mapping per atribut
 def map_infoavail(val):
     return {
-        1: "Sangat Sedikit",
-        2: "Sedikit",
-        3: "Cukup",
-        4: "Banyak",
-        5: "Sangat Banyak"
+        1: "Terbaik",
+        2: "Baik",
+        3: "Cukup baik",
+        4: "Buruk",
+        5: "Sangat buruk"
     }.get(val, "Tidak Diketahui")
 
 def map_housecost(val):
     return {
-        1: "Sangat Murah",
-        2: "Murah",
-        3: "Cukup",
-        4: "Mahal",
-        5: "Sangat Mahal"
+        1:"Terbaik",
+        2: "Baik",
+        3: "Cukup baik",
+        4: "Buruk",
+        5: "Sangat buruk"
     }.get(val, "Tidak Diketahui")
 
 def map_schoolquality(val):
     return {
-        1: "Sangat Buruk",
-        2: "Buruk",
-        3: "Cukup",
-        4: "Baik",
-        5: "Sangat Baik"
+        1: "Terbaik",
+        2: "Baik",
+        3: "Cukup baik",
+        4: "Buruk",
+        5: "Sangat buruk"
     }.get(val, "Tidak Diketahui")
 
 def map_policetrust(val):
     return {
-        1: "Sangat Tidak Percaya",
-        2: "Tidak Percaya",
-        3: "Netral",
-        4: "Percaya",
-        5: "Sangat Percaya"
+        1: "Terbaik",
+        2: "Baik",
+        3: "Cukup baik",
+        4: "Buruk",
+        5: "Sangat buruk"
     }.get(val, "Tidak Diketahui")
 
 def map_streetquality(val):
     return {
-        1: "Sangat Buruk",
-        2: "Buruk",
-        3: "Cukup",
-        4: "Baik",
-        5: "Sangat Baik"
+        1: "Terbaik",
+        2: "Baik",
+        3: "Cukup baik",
+        4: "Buruk",
+        5: "Sangat buruk"
     }.get(val, "Tidak Diketahui")
 
 def map_events(val):
     return {
-        1: "Sangat Tidak Menarik",
-        2: "Tidak Menarik",
-        3: "Cukup",
-        4: "Menarik",
-        5: "Sangat Menarik"
+        1: "Terbaik",
+        2: "Baik",
+        3: "Cukup baik",
+        4: "Buruk",
+        5: "Sangat buruk"
     }.get(val, "Tidak Diketahui")
 
 # Fungsi untuk mapping seluruh kolom
